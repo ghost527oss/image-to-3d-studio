@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- @node: F2.3 : plain black-and-white wireframe page (Phase 1). No colors, no animation. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>image-to-3d-studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.min.js",
+        "three/addons/exporters/GLTFExporter.js": "./vendor/GLTFExporter.js"
+      }
+    }
+  </script>
+  <style>
+    body { font-family: monospace; margin: 12px; color: #000; background: #fff; }
+    h1 { font-size: 16px; margin: 0 0 8px; }
+    .row { margin: 8px 0; }
+    button, select, textarea { font-family: monospace; border: 1px solid #000; background: #fff; color: #000; padding: 4px 8px; }
+    canvas { border: 1px solid #000; width: 384px; height: 384px; display: block; }
+    textarea { width: 100%; height: 160px; box-sizing: border-box; }
+    pre { border: 1px solid #000; padding: 6px; max-height: 240px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>image-to-3d-studio (step 1 wireframe)</h1>
+  <div class="row"><canvas id="view" width="384" height="384"></canvas></div>
+  <div class="row" id="views"></div>
+  <div class="row">
+    mode: <select id="mode"><option>clay</option><option>silhouette</option><option>edges</option></select>
+    <button id="capture">Capture Grid</button>
+    <button id="measure">Measure</button>
+    <button id="export">Export .glb</button>
+  </div>
+  <div class="row">
+    <div>model.json (paste to load):</div>
+    <textarea id="json"></textarea>
+    <button id="load">Load JSON</button>
+  </div>
+  <div class="row"><pre id="out">ready</pre></div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

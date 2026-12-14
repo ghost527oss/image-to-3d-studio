@@ -1,0 +1,11 @@
+{
+  "round": 0,
+  "author": "kiro",
+  "based_on": null,
+  "note": "Baseline render of the placeholder model, no edits.",
+  "edits": [],
+  "render": {
+    "views": ["front", "back", "left", "right", "top", "bottom", "front_45", "back_45"],
+    "modes": ["clay", "silhouette"]
+  }
+}

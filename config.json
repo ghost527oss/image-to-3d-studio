@@ -1,0 +1,15 @@
+{
+  "max_rounds": 10,
+  "default_views": ["front", "back", "left", "right", "top", "bottom", "front_45", "back_45"],
+  "default_modes": ["clay", "silhouette"],
+  "tile_px": 384,
+  "limits": {
+    "slice_y": [0, 6],
+    "slice_w": [0.02, 3],
+    "slice_d": [0.02, 3],
+    "slice_twist": [-360, 360],
+    "sides": [3, 48],
+    "max_slices": 64,
+    "max_edits_per_round": 60
+  }
+}

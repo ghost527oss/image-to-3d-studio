@@ -1,0 +1,13 @@
+{
+  "round": 4,
+  "author": "kiro",
+  "based_on": "renders/round-001",
+  "note": "Valid round after two rejections. Requests a fit (not implemented yet) and stops the session.",
+  "target_part": "body",
+  "edits": [
+    { "op": "add", "param": "body.slices.3.w", "delta": -0.05 },
+    { "op": "insert_slice", "part": "body", "at": 4, "slice": { "y": 2.0, "w": 0.35, "d": 0.28, "twist": 30 } }
+  ],
+  "fit": { "run": true, "targets": ["silhouette"], "iterations": 100 },
+  "stop": true
+}

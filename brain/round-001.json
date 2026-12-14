@@ -1,0 +1,16 @@
+{
+  "round": 1,
+  "author": "kiro",
+  "based_on": "renders/round-000",
+  "note": "Widen the shoulder slice, add more twist higher up, lock the cap.",
+  "target_part": "body",
+  "edits": [
+    { "op": "set", "param": "body.slices.1.w", "value": 0.95 },
+    { "op": "add", "param": "body.slices.2.twist", "delta": 15 },
+    { "op": "lock", "part": "cap" }
+  ],
+  "render": {
+    "views": ["front", "right", "top", "front_45"],
+    "modes": ["clay", "silhouette"]
+  }
+}

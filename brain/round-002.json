@@ -1,0 +1,9 @@
+{
+  "round": 2,
+  "author": "kiro",
+  "based_on": "renders/round-001",
+  "note": "DELIBERATELY WRONG: edits the cap, which round 1 locked. Must be rejected.",
+  "edits": [
+    { "op": "set", "param": "cap.slices.1.y", "value": 2.7 }
+  ]
+}

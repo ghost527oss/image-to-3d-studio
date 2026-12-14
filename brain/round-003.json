@@ -1,0 +1,9 @@
+{
+  "round": 3,
+  "author": "kiro",
+  "based_on": "renders/round-001",
+  "note": "DELIBERATELY WRONG: parameter name does not exist in the schema. Must be rejected.",
+  "edits": [
+    { "op": "set", "param": "body.height", "value": 5 }
+  ]
+}
