@@ -14,9 +14,9 @@
 - [x] 1.8 Khronos validator: 0 errors, 0 warnings on exported GLBs
 - [x] 1.9 Docs: README, REQUIREMENTS, PLAN, TASKS, PROTOCOL
 - [x] 1.10 Workflow file written and parsed (F3.2)
-- [ ] 1.11 Create the empty public GitHub repo (blocked: this session's token cannot create repos, 403)
-- [ ] 1.12 Push, and confirm Actions reproduces the same accept/reject results and commits `renders/`
-- [ ] 1.13 Confirm a push made by Actions does not start another run
+- [x] 1.11 Create the empty public GitHub repo (you created it; the session token could not)
+- [x] 1.12 Push, and confirm Actions reproduces the same accept/reject results and commits `renders/` (run 49351329438: rounds 0, 1, 4 accepted; 2, 3 rejected)
+- [x] 1.13 Confirm a push made by Actions does not start another run (only one run exists)
 
 ## Step 2: reference photo and human base (not started)
 
