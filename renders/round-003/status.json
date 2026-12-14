@@ -1,0 +1,10 @@
+{
+  "round": 3,
+  "ok": false,
+  "stop": false,
+  "errors": [
+    "schema: edit 0 (set) /param must match pattern \"^[a-z][a-z0-9_]{0,31}\\.(sides|slices\\.[0-9]{1,2}\\.(y|w|d|twist))$\", expected \"<part>.sides\" or \"<part>.slices.<index>.<y|w|d|twist>\""
+  ],
+  "warnings": [],
+  "author": "kiro"
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "placeholder-vase",
+  "parts": [
+    {
+      "id": "body",
+      "type": "loft",
+      "locked": false,
+      "sides": 8,
+      "slices": [
+        {
+          "y": 0,
+          "w": 0.6,
+          "d": 0.45,
+          "twist": 0
+        },
+        {
+          "y": 0.6,
+          "w": 0.95,
+          "d": 0.6,
+          "twist": 10
+        },
+        {
+          "y": 1.2,
+          "w": 0.7,
+          "d": 0.55,
+          "twist": 35
+        },
+        {
+          "y": 1.8,
+          "w": 0.45,
+          "d": 0.35,
+          "twist": 30
+        },
+        {
+          "y": 2.2,
+          "w": 0.25,
+          "d": 0.2,
+          "twist": 30
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "type": "loft",
+      "locked": true,
+      "sides": 16,
+      "slices": [
+        {
+          "y": 2.2,
+          "w": 0.3,
+          "d": 0.3,
+          "twist": 0
+        },
+        {
+          "y": 2.5,
+          "w": 0.3,
+          "d": 0.3,
+          "twist": 0
+        }
+      ]
+    }
+  ]
+}

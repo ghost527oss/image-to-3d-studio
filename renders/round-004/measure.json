@@ -1,0 +1,43 @@
+{
+  "model_name": "placeholder-vase",
+  "overall": {
+    "width_x": 0.9356,
+    "height_y": 2.5,
+    "depth_z": 0.5909,
+    "height_to_width": 2.6722,
+    "min": [
+      -0.4678,
+      0,
+      -0.2954
+    ],
+    "max": [
+      0.4678,
+      2.5,
+      0.2954
+    ]
+  },
+  "parts": [
+    {
+      "id": "body",
+      "y_min": 0,
+      "y_max": 2.2,
+      "width_x": 0.9356,
+      "depth_z": 0.5909,
+      "height": 2.2,
+      "triangles": 96,
+      "signed_volume": 0.5176
+    },
+    {
+      "id": "cap",
+      "y_min": 2.2,
+      "y_max": 2.5,
+      "width_x": 0.3,
+      "depth_z": 0.3,
+      "height": 0.3,
+      "triangles": 64,
+      "signed_volume": 0.0207
+    }
+  ],
+  "reference": null,
+  "note": "No reference photo is attached yet, so there are no error numbers. Step 1 reports model size only."
+}

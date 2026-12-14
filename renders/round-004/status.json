@@ -1,0 +1,103 @@
+{
+  "round": 4,
+  "ok": true,
+  "stop": true,
+  "errors": [],
+  "warnings": [],
+  "author": "kiro",
+  "outputs": {
+    "grid": {
+      "file": "grid.png",
+      "columns": 4,
+      "rows": 4,
+      "bytes": 189186,
+      "tiles": [
+        {
+          "view": "front",
+          "mode": "clay"
+        },
+        {
+          "view": "back",
+          "mode": "clay"
+        },
+        {
+          "view": "left",
+          "mode": "clay"
+        },
+        {
+          "view": "right",
+          "mode": "clay"
+        },
+        {
+          "view": "top",
+          "mode": "clay"
+        },
+        {
+          "view": "bottom",
+          "mode": "clay"
+        },
+        {
+          "view": "front_45",
+          "mode": "clay"
+        },
+        {
+          "view": "back_45",
+          "mode": "clay"
+        },
+        {
+          "view": "front",
+          "mode": "silhouette"
+        },
+        {
+          "view": "back",
+          "mode": "silhouette"
+        },
+        {
+          "view": "left",
+          "mode": "silhouette"
+        },
+        {
+          "view": "right",
+          "mode": "silhouette"
+        },
+        {
+          "view": "top",
+          "mode": "silhouette"
+        },
+        {
+          "view": "bottom",
+          "mode": "silhouette"
+        },
+        {
+          "view": "front_45",
+          "mode": "silhouette"
+        },
+        {
+          "view": "back_45",
+          "mode": "silhouette"
+        }
+      ]
+    },
+    "measure": {
+      "file": "measure.json"
+    },
+    "glb": {
+      "file": "model.glb",
+      "bytes": 4944
+    }
+  },
+  "applied_edits": [
+    "add body.slices.3.w: 0.45 -> 0.4",
+    "insert_slice body@4"
+  ],
+  "locked_parts": [
+    "cap"
+  ],
+  "fit": {
+    "requested": true,
+    "executed": false,
+    "note": "fitting is not implemented yet (planned step 3)"
+  },
+  "note": "Valid round after two rejections. Requests a fit (not implemented yet) and stops the session.",
+  "github_run_id": "49351329438"
+}

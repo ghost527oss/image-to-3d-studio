@@ -1,0 +1,71 @@
+{
+  "round": 1,
+  "ok": true,
+  "stop": false,
+  "errors": [],
+  "warnings": [],
+  "author": "kiro",
+  "outputs": {
+    "grid": {
+      "file": "grid.png",
+      "columns": 4,
+      "rows": 2,
+      "bytes": 100807,
+      "tiles": [
+        {
+          "view": "front",
+          "mode": "clay"
+        },
+        {
+          "view": "right",
+          "mode": "clay"
+        },
+        {
+          "view": "top",
+          "mode": "clay"
+        },
+        {
+          "view": "front_45",
+          "mode": "clay"
+        },
+        {
+          "view": "front",
+          "mode": "silhouette"
+        },
+        {
+          "view": "right",
+          "mode": "silhouette"
+        },
+        {
+          "view": "top",
+          "mode": "silhouette"
+        },
+        {
+          "view": "front_45",
+          "mode": "silhouette"
+        }
+      ]
+    },
+    "measure": {
+      "file": "measure.json"
+    },
+    "glb": {
+      "file": "model.glb",
+      "bytes": 4656
+    }
+  },
+  "applied_edits": [
+    "set body.slices.1.w: 0.8 -> 0.95",
+    "add body.slices.2.twist: 20 -> 35",
+    "lock cap"
+  ],
+  "locked_parts": [
+    "cap"
+  ],
+  "fit": {
+    "requested": false,
+    "executed": false
+  },
+  "note": "Widen the shoulder slice, add more twist higher up, lock the cap.",
+  "github_run_id": "49351329438"
+}

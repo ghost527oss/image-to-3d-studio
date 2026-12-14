@@ -1,0 +1,10 @@
+{
+  "round": 2,
+  "ok": false,
+  "stop": false,
+  "errors": [
+    "edit 0 (set): part \"cap\" is locked, unlock it first"
+  ],
+  "warnings": [],
+  "author": "kiro"
+}
